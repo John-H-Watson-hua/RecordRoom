@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "theme": {
+    "style": "大封面",
+    "theme": "深色",
+    "color": "-3037081",
+    "extract": "false",
+    "motion": "true",
+    "tint": "35",
+    "lyricSize": "24",
+    "customLayout": "true",
+    "layout": "[{\"kind\":\"黑胶\",\"x\":0.5,\"y\":0.43,\"size\":0.79},{\"kind\":\"歌名\",\"x\":0.5,\"y\":0.91,\"size\":0.90}]"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "sources": [
+    {"id":"personal","name":"我的音频服务","type":"自定义","base":"https://example.invalid/music","enabled":false}
+  ]
+}

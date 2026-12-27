@@ -1,0 +1,8 @@
+  <testcase name="missingCurrent" classname="org.recordroom.core.LibraryTest" time="0.017"/>
+  <testcase name="preserveVersions" classname="org.recordroom.core.LibraryTest" time="0.015"/>
+  <testcase name="missingBeforeCurrent" classname="org.recordroom.core.LibraryTest" time="0.0"/>
+  <testcase name="hours" classname="org.recordroom.core.LibraryTest" time="0.0"/>
+  <testcase name="unicodeSearch" classname="org.recordroom.core.LibraryTest" time="0.001"/>
+  <testcase name="karaoke" classname="org.recordroom.core.TimedTextTest" time="0.014"/>
+  <testcase name="lrc" classname="org.recordroom.core.TimedTextTest" time="0.002"/>
+  <testcase name="plain" classname="org.recordroom.core.TimedTextTest" time="0.0"/>

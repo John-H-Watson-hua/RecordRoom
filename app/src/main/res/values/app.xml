@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">音乐室</string>
+    <style name="Theme.RecordRoom" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F3EE</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

@@ -1,0 +1,3 @@
+state=PlaybackState {state=NONE(0), position=155450, buffered position=155450, speed=0.0, updated=3330395, actions=7339701, custom actions=[], active item id=0, error=null}
+      metadata: size=5, description=Signal-2, Music, null
+      queueTitle=null, size=2

@@ -1,0 +1,7 @@
+org.recordroom.DeviceTest:.....
+org.recordroom.PlaybackTest:.
+org.recordroom.RecoveryTest:....
+
+Time: 5.083
+
+OK (10 tests)

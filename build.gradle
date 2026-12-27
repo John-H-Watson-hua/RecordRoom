@@ -1,0 +1,13 @@
+plugins {
+    id 'com.android.application' version '8.9.1' apply false
+    id 'org.jetbrains.kotlin.android' version '2.1.20' apply false
+    id 'org.jetbrains.kotlin.jvm' version '2.1.20' apply false
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.1.20' apply false
+}
+
+// An ASCII build directory avoids Windows JVM path conversion failures in dexing and test workers.
+subprojects {
+    if (providers.gradleProperty("roomBuildRoot").isPresent()) {
+        layout.buildDirectory.set(file(providers.gradleProperty("roomBuildRoot").get() + "/" + name))
+    }
+}
